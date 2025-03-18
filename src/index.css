@@ -24,8 +24,13 @@
 }
 
 body {
-  background-color: #d2d1d1;
+  background-color: #fcf9f9;
 }
+
+a.active h2 {
+  color: var(--tirytery-color);
+}
+
 
 /*NAV BAR*/
 
@@ -132,11 +137,11 @@ section .btn,
   border-radius: 10px;
   font-size: 1rem;
   font-weight: 800;
-  transition: all 0.3s ease;
+  transition: all 0.5s ease;
 }
 
 section .btn:hover {
-  border: none;
+  border-color: transparent;
   background-color: var(--tirytery-color);
   color: var(--primary-color);
 }
@@ -181,7 +186,7 @@ section .btn:hover {
 
 .sidebar .buttons .btn:hover {
   background-color: #161b1e;
-  border: none;
+  border-color: transparent;
 }
 
 /*MEDIA QURIES*/
