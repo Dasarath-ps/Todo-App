@@ -23,11 +23,17 @@
 
 .navbar {
   display: flex;
+  background-color: var(--secondary-color);
 }
 
 .menu {
   font-size: 2rem;
   padding: 1rem 1.3rem;
+}
+
+.menu img {
+  height: 40px;
+  color: red;
 }
 
 .todo-name img {
@@ -97,7 +103,8 @@ section .date {
 }
 
 
-section .btn {
+section .btn,
+.sidebar .buttons .btn {
   background-color: var(--light-color);
   color: var(--tirytery-color);
   padding: 0.5rem 1.1rem;
@@ -110,18 +117,50 @@ section .btn {
 section .btn:hover {
   border: none;
   background-color: var(--tirytery-color);
-  color: var(--secondary-color);
+  color: var(--primary-color);
 }
 
 /*SIDE BAR*/
 .sidebar {
-  height: 100vh;
-  width: 200px;
-  background-color: aqua;
+  position: fixed;
+  left: 0;
+  height: 91vh;
+  width: 250px;
+  background-color: var(--secondary-color);
+  transition: all 0.5s ease;
+  overflow: hidden;
 }
 
-.sidebarActive {
-  width: 0;
+
+.sidebar.active {
+  left: -250px;
+}
+
+.sidebar h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  border-radius: 7px;
+  color: var(--primary-color);
+  margin: 5px 2px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.sidebar h2:hover {
+  background-color: var(--light-color);
+}
+
+.sidebar .buttons {
+  display: flex;
+  justify-content: center;
+  margin: 4rem 0;
+}
+
+.sidebar .buttons .btn:hover {
+  background-color: #161b1e;
+  border: none;
 }
 
 /*MEDIA QURIES*/

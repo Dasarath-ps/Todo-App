@@ -1,16 +1,13 @@
-import React, { useState } from 'react'
-import Sidebar from './Sidebar';
-Sidebar
-const Todomain = () => {
-  const [sidebar, showSidebar] = useState(false);
+import React from 'react'
+import Sidebar from './Sidebar'
+const Todomain = ({ sidebar }) => {
   return (
     <div>
-
+      <Sidebar sidebar={sidebar} />
       <div className="content">
-        <Sidebar show={sidebar} />
         <section>
           <div className="to-dos">
-            <input onClick={() => showSidebar(!sidebar)} type="text" placeholder="Enter ToDo" />
+            <input placeholder="Enter ToDo" />
           </div>
           <div className="date">
             <input type="date" />
