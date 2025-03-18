@@ -1,6 +1,7 @@
 
 import React from 'react'
 import icon from '../../icons/close.png'
+import logo from '../../icons/todo-logo.png'
 const Navbar = ({ sidebar, showSidebar }) => {
   return (
     <div className='navbar'>
@@ -17,7 +18,8 @@ const Navbar = ({ sidebar, showSidebar }) => {
 
       </div>
       <div className="todo-name">
-        <img src="https://cdn5.f-cdn.com/contestentries/77858/10372741/53760badd4bc1_thumb900.jpg" alt="" />
+        <img src={logo} alt="" />
+        <label id='Todo'>Todo</label>
       </div>
     </div>
   )
