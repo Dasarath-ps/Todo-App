@@ -8,6 +8,8 @@ import Urjent from './pages/Urjent'
 import About from './pages/Aboutus'
 import Pending from './pages/Pending'
 import Profile from './pages/Profile'
+import Login from './pages/Login'
+import Signup from './pages/Signup'
 
 function App() {
   const [sidebar, showSidebar] = useState(false);
@@ -15,7 +17,8 @@ function App() {
     <>
       <Navbar sidebar={sidebar} showSidebar={showSidebar} />
       <Routes>
-        <Route path='/' element={<Todomain sidebar={sidebar} />} />
+        <Route path='/' element={<Signup />} />
+        <Route path='/home' element={<Todomain sidebar={sidebar} />} />
         <Route path='/completed' element={<Compleate sidebar={sidebar} />} />
         <Route path='/about' element={<About sidebar={sidebar} />} />
         <Route path='/pending' element={<Pending sidebar={sidebar} />} />

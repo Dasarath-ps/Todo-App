@@ -1,0 +1,36 @@
+/*NAV BAR*/
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--secondary-color);
+}
+
+.menu {
+  font-size: 2rem;
+  padding: 1rem 1.3rem;
+}
+
+.menu img {
+  height: 40px;
+  color: red;
+}
+
+.todo-name {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-right: 20px;
+}
+
+.todo-name img {
+  height: 50px;
+}
+
+#Todo {
+  font-family: Itim;
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: var(--primary-color);
+}

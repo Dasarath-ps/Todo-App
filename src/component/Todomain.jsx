@@ -1,10 +1,11 @@
 import React from 'react'
 import Sidebar from './Sidebar'
+import '../style/todoSection.css'
 const Todomain = ({ sidebar }) => {
   return (
     <div>
       <Sidebar sidebar={sidebar} />
-      <div className="content">
+      <div className="todo-container">
         <section>
           <div className="to-dos">
             <input placeholder="Enter ToDo" />

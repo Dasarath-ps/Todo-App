@@ -1,6 +1,6 @@
 
 import React from 'react'
-import icon from '../../icons/close.png'
+import '../style/navbar.css'
 import logo from '../../icons/todo-logo.png'
 const Navbar = ({ sidebar, showSidebar }) => {
   return (
