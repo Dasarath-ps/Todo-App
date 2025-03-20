@@ -1,0 +1,37 @@
+.login-container img {
+  display: flex;
+  max-width: 700px;
+  height: 70vh;
+  margin: auto;
+  padding: 60px 0;
+  border-radius: 70px;
+}
+
+.login-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.login-container input {
+  max-width: 400px;
+  height: 40px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.content .btn {
+  margin-top: 1rem;
+  color: var(--primary-color);
+}
+
+@media (width<1000px) {
+  .login-container {
+    display: flex;
+    flex-direction: column;
+  }
+}
